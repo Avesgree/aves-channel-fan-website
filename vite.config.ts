@@ -9,8 +9,9 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  base: '/название-твоего-репозитория/', // <-- замени на точное имя репозитория
+  base: '/aves-channel-fan-website/',
 })
+
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
